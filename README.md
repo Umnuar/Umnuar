@@ -16,7 +16,7 @@
 
 ## Xin chào 👋
 
-Mình là **Umnuar**. Mình làm ứng dụng web và phần mềm máy tính. Dự án lớn nhất của mình là một cuốn từ điển giúp mọi người tra cứu, nghe và học tiếng Xơ Đăng, kể cả khi không có mạng.
+Mình là **Umnuar**. Mình làm web, ứng dụng và công cụ hữu ích. Dự án lớn nhất của mình là một cuốn từ điển giúp mọi người tra cứu, nghe và học tiếng Xơ Đăng, kể cả khi không có mạng.
 
 ## Dự án nổi bật
 
@@ -64,9 +64,7 @@ Luyện tiếng Anh bằng cách nghe chép chính tả và dịch từng câu t
 | Dự án | Mô tả |
 | :-- | :-- |
 | [**agent-rules**](https://github.com/Umnuar/agent-rules) | Một bộ quy tắc dùng chung cho Claude Code, Codex CLI và Gemini CLI |
-| [**umnuar.github.io**](https://github.com/Umnuar/Umnuar.github.io) | Trang cá nhân dạng lưới thẻ, viết bằng HTML, CSS và JavaScript thuần |
-| **QLHK** · mã nguồn riêng tư | Phần mềm máy tính quản lý hộ khẩu và dữ liệu dân cư cho UBND xã Đăk Hà |
-| **QLNN** · mã nguồn riêng tư | Phần mềm máy tính quản lý nông nghiệp và hộ sản xuất cho UBND xã Đăk Hà |
+| [**umnuar.github.io**](https://github.com/Umnuar/Umnuar.github.io) | Trang cá nhân viết bằng HTML, CSS và JavaScript thuần |
 
 ## Công nghệ mình dùng
 
