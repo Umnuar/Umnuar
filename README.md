@@ -2,23 +2,19 @@
 
 <a href="https://umnuar.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Umnuar: làm web, ứng dụng và công cụ hữu ích" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ten-toi.webp">
+    <img src="assets/ten-sang.webp" alt="Umnuar" width="100%">
   </picture>
 </a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-umnuar.github.io-15803d?style=flat-square)](https://umnuar.github.io)
-[![Email](https://img.shields.io/badge/Email-Li%C3%AAn%20h%E1%BB%87-15803d?style=flat-square)](mailto:umnuar5088.business@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-Umnuar-15803d?style=flat-square)](https://facebook.com/Umnuar)
-[![Discord](https://img.shields.io/badge/Discord-Tham%20gia-15803d?style=flat-square)](https://discord.gg/h33GtuwkZ9)
+Mình đang đi học và làm web, ứng dụng full stack.<br>
+Mình viết code cùng trợ lý AI.
+
+**[Trang cá nhân](https://umnuar.github.io)** · [Messenger](https://m.me/Umnuar) · [Email](mailto:umnuar5088.business@gmail.com) · [Facebook](https://facebook.com/Umnuar) · [Discord](https://discord.gg/h33GtuwkZ9)
 
 </div>
 
-## Xin chào 👋
-
-Mình là **Umnuar**. Mình làm web, ứng dụng và công cụ hữu ích. Dự án lớn nhất của mình là một cuốn từ điển giúp mọi người tra cứu, nghe và học tiếng Xơ Đăng, kể cả khi không có mạng.
-
-## Dự án nổi bật
+## Dự án
 
 <table>
 <tr>
@@ -28,15 +24,11 @@ Mình là **Umnuar**. Mình làm web, ứng dụng và công cụ hữu ích. D�
 
 ### Từ Điển Xơ Đăng
 
-Tra từ và dịch hai chiều Việt ⇄ Xơ Đăng, kèm giọng đọc bản địa, trắc nghiệm và trò chơi.
+Tra từ và dịch hai chiều Việt – Xơ Đăng, có giọng đọc bản địa, trắc nghiệm và trò chơi. Hơn 1.260 mục có giọng đọc, mở được cả khi mất mạng.
 
-- Cài như ứng dụng, dùng được ngoại tuyến
-- Hơn 1.260 mục có giọng đọc, nén bằng công cụ Rust tự viết
-- Giao diện không dùng thư viện runtime nào
+`TypeScript` `Rust` `Supabase`
 
-`TypeScript` `Rust` `Supabase` `Cloudflare Workers`
-
-**[Dùng thử](https://umnuar.github.io/xodang/)** · [Mã nguồn](https://github.com/Umnuar/xodang)
+**[Dùng thử](https://umnuar.github.io/xodang/)** · [Chuyện làm](https://umnuar.github.io/du-an/tu-dien-xo-dang/) · [Mã nguồn](https://github.com/Umnuar/xodang)
 
 </td>
 <td width="50%" valign="top">
@@ -45,40 +37,49 @@ Tra từ và dịch hai chiều Việt ⇄ Xơ Đăng, kèm giọng đọc bản
 
 ### Học Mây
 
-Luyện tiếng Anh bằng cách nghe chép chính tả và dịch từng câu từ tiếng Việt.
-
-- 26 bài nghe, 110 câu tự biên soạn thuộc 13 chủ đề
-- 24 bài viết theo ba trình độ, có mục lưu từ mới
-- Chọn từ để nghe cách đọc và xem phiên âm IPA
+Luyện tiếng Anh bằng cách nghe rồi chép lại từng câu, hoặc dịch từng câu từ tiếng Việt. Có 26 bài nghe và 24 bài viết, chọn một từ để nghe cách đọc và xem phiên âm.
 
 `React` `TypeScript` `Vite`
 
-**[Dùng thử](https://umnuar.github.io/hoc-may/)** · [Mã nguồn](https://github.com/Umnuar/hoc-may)
+**[Dùng thử](https://umnuar.github.io/hoc-may/)** · [Chuyện làm](https://umnuar.github.io/du-an/hoc-may/) · [Mã nguồn](https://github.com/Umnuar/hoc-may)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### agent-rules
+
+Một bộ quy tắc dùng chung cho Claude Code, Codex CLI và Gemini CLI.
+
+[Chuyện làm](https://umnuar.github.io/du-an/agent-rules/) · [Mã nguồn](https://github.com/Umnuar/agent-rules)
+
+</td>
+<td width="50%" valign="top">
+
+### umnuar.github.io
+
+Trang cá nhân có kính lỏng, tự thay đồ theo mùa và 12 ngày lễ. Viết bằng HTML, CSS và JavaScript thuần.
+
+[Mở trang](https://umnuar.github.io) · [Mã nguồn](https://github.com/Umnuar/Umnuar.github.io)
 
 </td>
 </tr>
 </table>
 
-### Các dự án khác
+## Thuê mình làm web hoặc ứng dụng
 
-| Dự án | Mô tả |
-| :-- | :-- |
-| [**agent-rules**](https://github.com/Umnuar/agent-rules) | Một bộ quy tắc dùng chung cho Claude Code, Codex CLI và Gemini CLI |
-| [**umnuar.github.io**](https://github.com/Umnuar/Umnuar.github.io) | Trang cá nhân viết bằng HTML, CSS và JavaScript thuần |
+| Loại việc | Giá | Thời gian |
+| :-- | :-- | :-- |
+| **Trang giới thiệu** cho quán, lớp học, sự kiện hoặc hồ sơ cá nhân | từ&nbsp;500&nbsp;nghìn | khoảng&nbsp;1&nbsp;tuần |
+| **Website nhiều trang** có danh mục sản phẩm, bài viết hoặc biểu mẫu liên hệ | từ&nbsp;1&nbsp;triệu | khoảng&nbsp;2&nbsp;tuần |
+| **Ứng dụng web** có tài khoản và lưu dữ liệu | từ&nbsp;2&nbsp;triệu | khoảng&nbsp;1&nbsp;tháng |
+
+Mình chỉ làm phần code, gồm frontend và backend. Tên miền, máy chủ và các dịch vụ khác bạn tự thuê. **[Nhắn mình qua Messenger](https://m.me/Umnuar)** để hỏi giá cụ thể.
 
 ## Công nghệ mình dùng
 
-| Nhóm | Công cụ |
-| :-- | :-- |
-| **Ngôn ngữ** | TypeScript, JavaScript, Rust, SQL, Python, HTML, CSS |
-| **Giao diện** | React, Vite, PWA, Service Worker, IndexedDB |
-| **Máy chủ và dữ liệu** | Supabase, PostgreSQL, Cloudflare Workers, Axum, SQLite |
-| **Kiểm thử và triển khai** | Vitest, GitHub Actions, GitHub Pages, Docker |
-
----
-
-<div align="center">
-
-Bạn có ý tưởng hay muốn góp ý? [Gửi email cho mình](mailto:umnuar5088.business@gmail.com) nhé. 🍀
-
-</div>
+- **Ngôn ngữ:** TypeScript, JavaScript, Rust, SQL, Python, HTML, CSS
+- **Frontend:** React, Vite, PWA
+- **Backend và dữ liệu:** Supabase, PostgreSQL, Cloudflare Workers, Axum, SQLite
+- **Kiểm thử và triển khai:** Vitest, GitHub Actions, GitHub Pages, Docker
