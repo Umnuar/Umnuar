@@ -48,14 +48,24 @@ Luyện tiếng Anh bằng cách nghe rồi chép lại từng câu, hoặc dị
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://umnuar.github.io/Real-Exam/"><img src="assets/real-exam.png" alt="Trang soát đề của Real Exam: đề gốc bên trái, bản làm trên web bên phải" width="100%"></a>
+
+### Real Exam
+
+Tải đề PDF hoặc Word lên rồi làm ngay trên web. Có đồng hồ, tự chấm phần trắc nghiệm, và làm lại được những câu sai.
+
+`React` `TypeScript` `Vite`
+
+**[Dùng thử](https://umnuar.github.io/Real-Exam/)** · [Chuyện làm](https://umnuar.github.io/du-an/real-exam/) · [Mã nguồn](https://github.com/Umnuar/Real-Exam)
+
+</td>
+<td width="50%" valign="top">
+
 ### agent-rules
 
 Một bộ quy tắc dùng chung cho Claude Code, Codex CLI và Gemini CLI.
 
 [Chuyện làm](https://umnuar.github.io/du-an/agent-rules/) · [Mã nguồn](https://github.com/Umnuar/agent-rules)
-
-</td>
-<td width="50%" valign="top">
 
 ### umnuar.github.io
 
